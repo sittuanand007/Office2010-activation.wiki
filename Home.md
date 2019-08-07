@@ -8,3 +8,7 @@ Microsoft office 2010 is amongst the world’s most widely used text processor. 
 With enhanced paste button you can choose from multiple options that save your time and effort.
  Sparklines and Slicer are newly added features in Microsoft Excel 2010 that provide you extra summery and significant details about your data.
 PowerPoint 2010 boost a very useful feature, “Broadcast Slide Show” that let you broadcast your presentation instantly.
+
+## Download Office 2010- 64 bit
+1. https://www.microsoft.com/en-us/download/details.aspx?id=39647
+
